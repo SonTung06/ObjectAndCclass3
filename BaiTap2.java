@@ -1,15 +1,11 @@
 package HomeWork.Oop3;
-
 import java.util.*;
-
 public class BaiTap2 {
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
-
 		Employee[] employees = new Employee[100];
 		int count = 0;
 		int choice;
-
 		do {
 			System.out.println("===== EMPLOYEE MANAGEMENT =====");
 			System.out.println("1. Thêm nhân viên");
@@ -20,9 +16,7 @@ public class BaiTap2 {
 			System.out.println("6. Lọc theo phòng ban");
 			System.out.println("0. Thoát");
 			System.out.print("Chọn: ");
-			choice = sc.nextInt();
-			sc.nextLine();
-
+			choice = Integer.parseInt(sc.nextLine());
 			switch (choice) {
 			case 1:
 				System.out.print("Tên: ");
@@ -54,21 +48,13 @@ public class BaiTap2 {
 				String id = sc.nextLine();
 				System.out.print("Phần trăm tăng lương: ");
 				double percent = sc.nextDouble();
-
-				boolean updated = false;
 				for (int i = 0; i < count; i++) {
 					if (employees[i].getEmployeeId().equals(id)) {
 						employees[i].applyRaise(percent);
-						updated = true;
-						System.out.println(" Đã tăng lương.");
+						System.out.println("Đã tăng lương");
 						break;
 					}
 				}
-				if (!updated) {
-					System.out.println("Không tìm thấy nhân viên");
-				}
-				break;
-
 			case 4:
 				if (count == 0)
 					break;
@@ -116,5 +102,4 @@ public class BaiTap2 {
 			}
 		} while (choice != 0);
 	}
-
 }
