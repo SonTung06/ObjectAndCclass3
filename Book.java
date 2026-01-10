@@ -15,6 +15,7 @@ public class Book {
 		this.author = author;
 		this.price = price;
 		this.isAvailable = isAvailable;
+		totalBook ++;
 	}
 	public String getBookId() {
 		return bookId;
@@ -64,7 +65,6 @@ public class Book {
 	public static int getTotalBooks() {
 		return totalBook;
 	}
-	int count;
 	public static Book findMostExpensiveBook(Book[] books, int count) {
 		if(count == 0) return null; 
 		Book max = books[0];
@@ -77,7 +77,7 @@ public class Book {
 	}
 	public static Book[] getBooksByAuthor(Book[] books, int count, String author) {
 		if(count==0)return null;
-		int countResult =0;
+		int countResult =0;	
 		Book[] result = new Book[count];
 		for(int i = 0;i<count;i++) {
 			if(books[i].getAuthor().equalsIgnoreCase(author)) {
