@@ -80,10 +80,10 @@ public class BaiTap2 {
 
 			case 6:
 				System.out.print("Nhập phòng ban: ");
-				String dep = sc.nextLine();
+				String depart = sc.nextLine();
 				boolean found = false;
 				for (int i = 0; i < count; i++) {
-					if (employees[i].getDepartment().equalsIgnoreCase(dep)) {
+					if (employees[i].getDepartment().equalsIgnoreCase(depart)) {
 						System.out.println(employees[i]);
 						found = true;
 					}
@@ -94,11 +94,11 @@ public class BaiTap2 {
 				break;
 
 			case 0:
-				System.out.println("Thoát chương trình");
+				System.out.println("Thoát");
 				break;
 
 			default:
-				System.out.println("Lựa chọn không hợp lệ");
+				System.out.println("Không có lựa chọn này");
 			}
 		} while (choice != 0);
 	}
